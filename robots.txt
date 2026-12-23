@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aevorastudiosdev.github.io/walkwith/sitemap.xml
